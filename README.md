@@ -2,6 +2,15 @@
 
 A deployable **Python machine-learning demo** designed for recruiters to use. Choose a model, train it on a reproducible sample dataset or bring your own CSV, inspect evaluation metrics, and visualize results.
 
+## Live Demo
+
+🚀 **[Try ML Lab Online](https://ml-lab-jo6zpagjsa93dmpsvay2e8.streamlit.app/)**
+
+Explore machine learning algorithms, generate
+sample datasets, upload CSV files, and evaluate
+predictions directly in your browser.
+No installation required.
+
 ## What it demonstrates
 
 - **Real models:** Linear Regression, Logistic Regression, Decision Tree, Random Forest, Gradient Boosting, K-Nearest Neighbors, K-Means, and a basic Neural Network (MLP).
